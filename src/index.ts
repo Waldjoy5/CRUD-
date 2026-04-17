@@ -1,1 +1,4 @@
-console.log("hello world kiase ho ap log")
+import express from 'express'
+
+const app = express()
+ 
